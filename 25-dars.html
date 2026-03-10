@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text">
+    <button onclick="yaratish()">save</button>
+
+    <script>
+        function yaratish() {
+            let div = document.createElement('div')
+            div.innerHTML = document.getElementsByTagName('input')[0].value
+
+            let button = document.createElement('button')
+            button.innerHTML = "Delete"
+            button.addEventListener('click', () => {
+                div.remote()
+            })
+            div.appendChild(buttton)
+            let body = document.getElementsByTagName('body')[0]
+            body.appendChild(div)
+        }
+    </script>
+</body>
+
+</html>
